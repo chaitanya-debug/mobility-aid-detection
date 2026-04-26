@@ -14,7 +14,7 @@ This project is a deep learning-based system that detects mobility aids such as 
 
 ## ▶️ How to Run
 pip install -r requirements.txt  
-python realtime_detection.py
+python disability_detection.py
 
 ## 📁 Dataset
 Dataset not included due to size. Use custom dataset.
